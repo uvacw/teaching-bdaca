@@ -10,13 +10,34 @@
 \\Week 6: »Supervised Approaches to Text Analysis«
 \\Monday}
 \author[Anne Kroon]{Anne Kroon\\ \footnotesize{a.c.kroon@uva.nl \\}}
-\date{December 1, 2025}
+\date{Monday, November 30, 2026}
 \institute[UvA CW]{UvA RM Communication Science}
 
 
 \begin{frame}{}
 	\titlepage
 \end{frame}
+
+{
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{}
+\begin{frame}[label=weeksevenpitch,noframenumbering]{Prepare your Week 7 project pitch}
+    On Monday 7 December, you will pitch your individual final project.
+
+    \begin{itemize}
+        \item \textbf{Research question.} What do you want to find out, and why does it matter?
+        \item \textbf{Data and method.} What will you analyse, and why does your approach fit the question?
+        \item \textbf{One limitation.} What could weaken your study, and how would you check or address it?
+    \end{itemize}
+
+    \textbf{2 minutes to pitch, 1 minute to answer a peer's question.}
+    You can use one slide or a few slides.
+
+    \begin{block}{Canvas submission before 13:00 on Monday 7 December}
+        Upload your slides together as one PDF.
+    \end{block}
+\end{frame}
+}
 
 \begin{frame}{Today}
 	\tableofcontents
@@ -25,10 +46,10 @@
 \question{Everything clear from last week?}
 
 \begin{frame}[standout]
-This week, we will get a general overview of working with textual data. Due to a lack of time, I will introduce you to some of the basic concepts, point you to resources, and give you a practical, hands-on introduction. 
+In Week 4, we turned texts into numbers. In Week 5, we used those representations to discover groups and topics. This week, we add manually coded labels and learn to predict a category for a new text.
 \end{frame}
 
-\section{Supervised Machine Learning for Text Classification}
+\section[Supervised text classification]{Supervised Machine Learning for Text Classification}
 
 \subsection{You have done it before!}
 \begin{frame}{You have done it before!}
@@ -56,7 +77,7 @@ This week, we will get a general overview of working with textual data. Due to a
 			\item<2->e.g., 2000 labeled cases, 1000 for training, 1000 for testing --- if successful, run on 100,000 unlabeled cases
 		\end{itemize}
 		\item<3-> We use many more independent variables (``features'')
-		\item<4-> Typically, IVs are word frequencies (often weighted, e.g. tf$\times$idf) ($\Rightarrow$BOW-representation)
+		\item<4-> Our features can be word counts, TF--IDF weights, or document embeddings, as in Weeks 4 and 5. We start with word counts.
 	\end{itemize}
 \end{frame}
 
@@ -119,8 +140,11 @@ I prepared exercises to work on \emph{during} the Thursday meeting (alone or in 
 \end{frame}
 
 \begin{frame}[standout]
-Next Monday: Short pitches to the class about the final project. 
-The more you prepare, the more feedback you can get! (but don't make it too long...)
+Next Monday, 7 December: individual project pitches.
+\par\medskip
+Prepare a two-minute pitch and be ready to answer a peer's question.
+\par\medskip
+\hyperlink{weeksevenpitch}{\beamergotobutton{Review the pitch instructions}}
 \end{frame}
 
 
